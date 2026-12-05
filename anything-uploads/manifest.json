@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "projectGroupId": "fdef57bd-c2fb-4f9c-8a29-6fafac877a7e",
+  "filesFolder": "apps/web/public/anything-uploads",
+  "files": [
+    {
+      "path": "065f6e62-a072-4699-8cc9-7f18c96f6373.jpg",
+      "oldUrls": [
+        "https://dtvoeevhaseb5.cloudfront.net/user-uploads/065f6e62-a072-4699-8cc9-7f18c96f6373.jpg",
+        "https://create-flux-file-upload-production.s3.amazonaws.com/user-uploads/065f6e62-a072-4699-8cc9-7f18c96f6373.jpg"
+      ],
+      "size": 119089,
+      "contentType": "image/jpeg",
+      "source": "s3"
+    },
+    {
+      "path": "49665ab4-08f5-4ea3-a284-1b5fb5f4c02c.jpg",
+      "oldUrls": [
+        "https://dtvoeevhaseb5.cloudfront.net/user-uploads/49665ab4-08f5-4ea3-a284-1b5fb5f4c02c.jpg",
+        "https://create-flux-file-upload-production.s3.amazonaws.com/user-uploads/49665ab4-08f5-4ea3-a284-1b5fb5f4c02c.jpg"
+      ],
+      "size": 108421,
+      "contentType": "image/jpeg",
+      "source": "s3"
+    },
+    {
+      "path": "7ba64c5f-6d05-47b0-b6d7-27253119499c.jpg",
+      "oldUrls": [
+        "https://dtvoeevhaseb5.cloudfront.net/user-uploads/7ba64c5f-6d05-47b0-b6d7-27253119499c.jpg",
+        "https://create-flux-file-upload-production.s3.amazonaws.com/user-uploads/7ba64c5f-6d05-47b0-b6d7-27253119499c.jpg"
+      ],
+      "size": 84958,
+      "contentType": "image/jpeg",
+      "source": "s3"
+    },
+    {
+      "path": "c7a0a2d6-f886-497e-8606-21429fee7607.jpg",
+      "oldUrls": [
+        "https://dtvoeevhaseb5.cloudfront.net/user-uploads/c7a0a2d6-f886-497e-8606-21429fee7607.jpg",
+        "https://create-flux-file-upload-production.s3.amazonaws.com/user-uploads/c7a0a2d6-f886-497e-8606-21429fee7607.jpg"
+      ],
+      "size": 165428,
+      "contentType": "image/jpeg",
+      "source": "s3"
+    }
+  ],
+  "skipped": [],
+  "notServed": []
+}
